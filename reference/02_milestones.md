@@ -33,7 +33,7 @@ Pick the milestones that match their track (`01_realistic_timelines.md`). Use 4 
 ## Phase 4: The search (Step-over, Bridge, Ready)
 - **Search kit.** Done when: their resume and LinkedIn headline name the target title and use the tally's words, and they have a 30-second answer to "why the switch?"
 - **First conversations.** Done when: five people in the field or at target employers have been contacted.
-- **Six-week search check** (six weeks after the search starts, or restarts after a change). Done when: they've counted what they sent and what came back. This planner's standard: if 20 tailored applications or 10 conversations haven't produced one interview, change one thing (the title they're aiming at, the resume's words, or more conversations and fewer cold applications) before sending more.
+- **Six-week search check** (the Friday of the search's sixth week: if the search starts, or restarts after a change, in row S of `06_calendar.md`, the check is row S + 5). Done when: they've counted what they sent and what came back. This planner's standard: if 20 tailored applications or 10 conversations haven't produced one interview, change one thing (the title they're aiming at, the resume's words, or more conversations and fewer cold applications) before sending more.
 - **First interview.** Done when: one interview for the target title is done.
 - **Offer.** Done when: they have an offer and have weighed it against their lowest acceptable pay.
 

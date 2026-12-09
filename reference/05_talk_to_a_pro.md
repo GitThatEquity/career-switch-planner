@@ -2,6 +2,8 @@
 
 A career switch touches money, law and health. When something the user has said matches a row below, that row gets one short line in the plan: who, why (one clause from the row), and by when. Most urgent first, three at most. Don't explain the law or the tax rules beyond what's written here, and never work out a deadline's date yourself: the paperwork or the professional has the exact date.
 
+Every row is a US service or a US law. For someone outside the US, follow rule 12 instead of naming these.
+
 | When they say... | Who to talk to | Why (the fact behind it) | By when |
 |---|---|---|---|
 | They're about to pay for a course, a certificate or school | Their local American Job Center. Find it at CareerOneStop.org or call 1-877-US-2JOBS. | Basic career services there are open to anyone looking for work. Laid-off workers may qualify for training help through the Dislocated Worker program; the rules vary by state. | Before they pay |
@@ -14,7 +16,7 @@ A career switch touches money, law and health. When something the user has said 
 | They plan to quit before they have an offer, with under 3 months of bills covered, or to borrow for school | A fee-only financial planner. For student loans, the school's financial aid office. | This planner's line: under 3 months of bills is a short runway. | Before they quit or enroll |
 | The new job needs a state license | The state licensing board. CareerOneStop's License Finder lists them. | License rules vary by state (BLS, on electricians, nurses and teachers). | Weeks 1 to 2 |
 | Their health is suffering in the job they have (sleep, anxiety, burnout) | Their doctor | Their health comes before the plan. | Soon, and before adding hours |
-| They sound like they're in crisis, or mention harming themselves | The 988 Suicide & Crisis Lifeline: call or text 988 (US) | Stop planning. | Now. The plan waits. |
+| They sound like they're in crisis, or mention harming themselves | The 988 Suicide & Crisis Lifeline: call or text 988 (US). Outside the US: their local emergency number or a local crisis line. | Stop planning. | Now. The plan waits. |
 
 ## Sources
 - American Job Centers and the Dislocated Worker program: U.S. Department of Labor, Employment and Training Administration (dol.gov/agencies/eta/workforce-investment/adult) and CareerOneStop.org.

@@ -39,6 +39,7 @@ For each effort phase: **weeks = hours ÷ their bad-week hours, rounded up to a 
 
 - **Building:** count only the course hours they have left.
 - **Ready:** proof (if a Bridge and they have none yet), then the search.
+- **Building or Ready, on a provisional Bridge:** the check (phase 1) comes first, because the postings tally is one of week 1's three things (rule 2).
 - **The honest range** runs from the low column (short end) to the high column (long end).
 - **The target date** is where the middle column lands.
 - **Counting on the calendar:** a phase of N weeks that starts in row S of `06_calendar.md` ends on the Friday of row S + N − 1. The next phase starts in row S + N.

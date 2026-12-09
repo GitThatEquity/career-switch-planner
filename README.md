@@ -4,6 +4,8 @@
 
 Drop this folder into a Claude project and Claude becomes a planner for one kind of goal: getting from "I want to switch careers" to a dated plan built around your real week, with three things to do in the next seven days.
 
+**Built for the US.** Its job-search numbers and the professionals it points you to are American. Outside the US the plan still works, and it tells you which parts to check where you live.
+
 ## What it does
 - **Asks before it plans.** Two short rounds of questions: your work now, the job you want, what you've done so far, your hours on a bad week, your money, what stopped you last time, and your date.
 - **Plans for your bad week.** Every plan runs on the hours you have when the week goes wrong, because that's the week most plans die in.
