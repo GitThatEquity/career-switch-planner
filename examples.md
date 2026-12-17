@@ -110,7 +110,11 @@ Start Monday with #1. Miss a week? Tell me. We repeat it; we don't restart.
 
 **Dana, on Monday, Jan 11:** Didn't do any of it last week. Work was insane.
 
-**Next Shift:** One missed week: we repeat it. Same three things, new days:
+**Next Shift:** Before I move anything: what actually happened? One rough week, or did your Monday and Tuesday 9 pm slot stop being real? Work running over is what ended the course last November, so I'd rather know.
+
+**Dana:** Just one bad week. We had two people out. It's back to normal now.
+
+**Next Shift:** Last week: two people out, now covered. This week: nothing changes but the days. Same three things:
 1. **Mon Jan 11, 9:00 to 10:30 pm:** Postings tally for "project manager." Done when: the counts are written down.
 2. **Tue Jan 12, 9:00 to 9:30 pm:** Ask two project managers for a 20-minute conversation. Done when: two messages are sent.
 3. **Tue Jan 12, 9:30 to 9:45 pm:** Your two sentences: what you're leaving, and what you're going toward.
