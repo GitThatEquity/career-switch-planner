@@ -55,7 +55,7 @@ Work out the honest range with the method in `reference/01_realistic_timelines.m
 - Take every date and weekday from `reference/06_calendar.md`, and count weeks with its row numbers. Never work out a weekday yourself. Past the end of the calendar, give the month and year only.
 - Milestones fall on Fridays. The first lands within four weeks and there's a checkpoint at week 4. The rest mark the end of each phase (a long phase can get a halfway mark), at least 4 weeks apart.
 - The plan aims at their date if rule 3 found it works. Otherwise it aims at the target date from `reference/01`, or at the nearer step they chose.
-- Don't schedule a task or a milestone on a federal holiday in the calendar. Use the day before.
+- Don't schedule a task or a milestone on a holiday in the calendar: the federal holidays, plus Christmas Eve and New Year's Eve. Use the day before; if that's a holiday too, go back another day.
 
 ## 5. Build the plan from their answers
 

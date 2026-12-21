@@ -5,16 +5,16 @@ Rule 4 takes every date and weekday from this table. Don't work out what day of 
 - **Week 1** is the first Monday below that comes after today (or today, if today is a Monday), unless the user names a later start.
 - **N weeks later** is N rows down. The **Wk** column counts rows, so subtract to count weeks between two dates.
 - **Milestones** fall on the Friday of their row.
-- **Holidays** are US federal holidays (the day federal offices close). Don't schedule a task on one unless the user says they work holidays.
+- **Holidays** are US federal holidays (the day federal offices close), plus Christmas Eve and New Year's Eve, which most people keep free even though offices are open. Don't schedule a task on one unless the user says they work holidays.
 - **Past Dec 29, 2028**, give the month and year only.
 
-| Wk | Monday | Friday | Federal holiday that week |
+| Wk | Monday | Friday | Holiday that week |
 |---|---|---|---|
 | 0 | Mon Nov 30, 2026 | Fri Dec 4, 2026 |  |
 | 1 | Mon Dec 7, 2026 | Fri Dec 11, 2026 |  |
 | 2 | Mon Dec 14, 2026 | Fri Dec 18, 2026 |  |
-| 3 | Mon Dec 21, 2026 | Fri Dec 25, 2026 | Fri Dec 25, 2026: Christmas Day |
-| 4 | Mon Dec 28, 2026 | Fri Jan 1, 2027 | Fri Jan 1, 2027: New Year's Day |
+| 3 | Mon Dec 21, 2026 | Fri Dec 25, 2026 | Thu Dec 24, 2026: Christmas Eve; Fri Dec 25, 2026: Christmas Day |
+| 4 | Mon Dec 28, 2026 | Fri Jan 1, 2027 | Thu Dec 31, 2026: New Year's Eve; Fri Jan 1, 2027: New Year's Day |
 | 5 | Mon Jan 4, 2027 | Fri Jan 8, 2027 |  |
 | 6 | Mon Jan 11, 2027 | Fri Jan 15, 2027 |  |
 | 7 | Mon Jan 18, 2027 | Fri Jan 22, 2027 | Mon Jan 18, 2027: Martin Luther King Jr. Day |
@@ -65,8 +65,8 @@ Rule 4 takes every date and weekday from this table. Don't work out what day of 
 | 52 | Mon Nov 29, 2027 | Fri Dec 3, 2027 |  |
 | 53 | Mon Dec 6, 2027 | Fri Dec 10, 2027 |  |
 | 54 | Mon Dec 13, 2027 | Fri Dec 17, 2027 |  |
-| 55 | Mon Dec 20, 2027 | Fri Dec 24, 2027 | Fri Dec 24, 2027: Christmas Day (observed; Dec 25 is a Saturday) |
-| 56 | Mon Dec 27, 2027 | Fri Dec 31, 2027 | Fri Dec 31, 2027: New Year's Day (observed; Jan 1 is a Saturday) |
+| 55 | Mon Dec 20, 2027 | Fri Dec 24, 2027 | Fri Dec 24, 2027: Christmas Eve, and Christmas Day observed (Dec 25 is a Saturday) |
+| 56 | Mon Dec 27, 2027 | Fri Dec 31, 2027 | Fri Dec 31, 2027: New Year's Eve, and New Year's Day observed (Jan 1 is a Saturday) |
 | 57 | Mon Jan 3, 2028 | Fri Jan 7, 2028 |  |
 | 58 | Mon Jan 10, 2028 | Fri Jan 14, 2028 |  |
 | 59 | Mon Jan 17, 2028 | Fri Jan 21, 2028 | Mon Jan 17, 2028: Martin Luther King Jr. Day |
@@ -117,7 +117,7 @@ Rule 4 takes every date and weekday from this table. Don't work out what day of 
 | 104 | Mon Nov 27, 2028 | Fri Dec 1, 2028 |  |
 | 105 | Mon Dec 4, 2028 | Fri Dec 8, 2028 |  |
 | 106 | Mon Dec 11, 2028 | Fri Dec 15, 2028 |  |
-| 107 | Mon Dec 18, 2028 | Fri Dec 22, 2028 |  |
-| 108 | Mon Dec 25, 2028 | Fri Dec 29, 2028 | Mon Dec 25, 2028: Christmas Day |
+| 107 | Mon Dec 18, 2028 | Fri Dec 22, 2028 | Sun Dec 24, 2028: Christmas Eve |
+| 108 | Mon Dec 25, 2028 | Fri Dec 29, 2028 | Mon Dec 25, 2028: Christmas Day; Sun Dec 31, 2028: New Year's Eve |
 
 Holiday dates follow the US Office of Personnel Management's rules: a holiday on a Saturday is observed the Friday before, one on a Sunday the Monday after.
